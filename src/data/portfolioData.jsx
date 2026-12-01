@@ -484,7 +484,7 @@ export const EVENTS_HIGHLIGHTS = [
 export const FULL_DATA = [
     {
         id: 1,
-        year: "June 2026 (Expected)",
+        year: "May 2026",
         title: "B.E. Computer Science",
         organization: "Chandigarh University",
         description: "Specializing in CSE with a CGPA of 7.24. Building the foundation of my technical career.",
@@ -499,7 +499,7 @@ export const FULL_DATA = [
     },
     {
         id: 2,
-        year: "Oct 2025 - Present",
+        year: "Oct 2025 - Dec 2025",
         title: "Operations Manager",
         organization: "WictroniX",
         description: "Managing team operations, ensuring smooth internal workflows and handling client communication.",
@@ -527,12 +527,12 @@ export const FULL_DATA = [
             challenge: "Creating engaging long-form content for a university audience.",
             solution: "Revamped editing style and improved audio mastering.",
             tech: ["Audio Editing", "Podcast Production", "Content Strategy"],
-            images: ["media/projects/InsightUniverse/kk3.webp"]
+            images: ["media/projects/Podcast/PD_ep_3_1.webp"]
         }
     },
     {
         id: 3,
-        year: "May 2025 - Aug 2025",
+        year: "Jun 2025 - Jun 2026",
         title: "Flutter Developer",
         organization: "Kampus Konnect",
         description: "Frontend development for a client project — implemented pixel-perfect Flutter UI, collaborated with designers and delivered a production-ready mobile app within sprint deadlines.",
@@ -548,7 +548,7 @@ export const FULL_DATA = [
     },
     {
         id: 4,
-        year: "March 2025 - Present",
+        year: "March 2025 - Feb 2026",
         title: "Veil - Anonymous Chat App",
         organization: "Personal Project",
         description: "A multi-platform chat app with interest-based matching and multi-level verification.",
@@ -648,7 +648,7 @@ export const FULL_DATA = [
             challenge: "Coordinating schedules and communications across multiple sub-teams during a busy semester.",
             solution: "Introduced structured documentation, weekly syncs, and a shared calendar which reduced conflicts and improved on-time deliveries.",
             tech: ["Event Coordination", "Slack", "Google Workspace"],
-            images: ["media/certificates/kk2.webp", "media/Events/kk1.webp"]
+            images: ["media/certificates/Microsoft student chapter sectarety.webp", "media/Events/EV_MS_SEC_1.webp"]
         }
     },
     {
@@ -756,7 +756,7 @@ export const FULL_DATA = [
             challenge: "Working with noisy social media datasets and extracting features for prediction.",
             solution: "Applied preprocessing pipelines, feature engineering and model validation to improve accuracy.",
             tech: ["Python", "scikit-learn", "Pandas"],
-            images: ["media/certificates/siddhathml.webp"]
+            images: ["media/certificates/Cetpa_traning_cert.webp"]
         }
     },
     {
